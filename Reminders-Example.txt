@@ -1,0 +1,8 @@
+2026-11-28 14:30 Buy milk
+2026-11-28 | 15:00 | Call mum
+28 Nov 2026, 2.30pm, Meeting with John
+29/11/2026 09:00 Dentist appointment
+Daily 08:00 Water plants
+Tomorrow 09:00 Pay electricity bill
+Buy bread
+# Lines starting with # are ignored
